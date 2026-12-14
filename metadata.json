@@ -1,0 +1,6 @@
+{
+  "name": "TubAmbient",
+  "description": "YouTube Shorts & Videos player with cinematic Ambient Glow lighting effect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
